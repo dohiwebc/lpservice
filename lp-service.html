@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Tech Hub | 次世代Web制作サービス</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="lp-service.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="container">
+        <div class="logo">
+            <i class="fa-solid fa-microchip"></i> AI-Tech <span>Hub</span>
+        </div>
+
+        <div class="menu-trigger" id="menu-trigger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <a href="#contact" class="nav-btn pc-only">無料相談する</a>
+    </div>
+</nav>
+
+<div class="half-modal" id="half-modal">
+    <div class="modal-content">
+        <div class="modal-handle"></div> <ul class="modal-links">
+            <li><a href="#features" class="modal-item"><i class="fa-solid fa-star"></i> 特徴</a></li>
+            <li><a href="#pricing" class="modal-item"><i class="fa-solid fa-tag"></i> 料金プラン</a></li>
+            <li><a href="#contact" class="modal-item"><i class="fa-solid fa-envelope"></i> お問い合わせ</a></li>
+        </ul>
+        <a href="#contact" class="modal-cta">無料で相談する</a>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modal-overlay"></div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-tag">AIと創造力を解き放つ</div>
+            <h1>次世代のWeb制作を、<br><span class="gradient-text">もっと身近に。</span></h1>
+            <p>圧倒的なスピードとデザイン性。あなたのアイデアを、AIの力で最速で形にします。</p>
+            <div class="hero-btns">
+                <a href="#pricing" class="btn-primary">料金プランを見る</a>
+                <a href="#features" class="btn-secondary">詳しく知る</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card reveal">
+                    <div class="icon-box red"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3>革新的なスピード</h3>
+                    <p>AIワークフローにより、通常の制作期間を50%短縮。機会損失を防ぎます。</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="icon-box orange"><i class="fa-solid fa-handshake"></i></div>
+                    <h3>伴走型サポート</h3>
+                    <p>専門スタッフがヒアリングから公開後まで、あなたのビジネスに寄り添います。</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="icon-box blue"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>最新の技術スタック</h3>
+                    <p>FirebaseやReactなど、拡張性の高い技術で将来の成長を支えます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing Plan</h2>
+            <div class="price-grid">
+                <div class="price-card reveal">
+                    <div class="price-header">
+                        <i class="fa-solid fa-paper-plane plan-icon"></i>
+                        <h3>ライト</h3>
+                        <div class="price">¥50,000<span>〜</span></div>
+                    </div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> LP制作（1ページ）</li>
+                        <li><i class="fa-solid fa-check"></i> レスポンシブ対応</li>
+                        <li><i class="fa-solid fa-check"></i> お問い合わせフォーム</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i> 独自ドメイン設定</li>
+                    </ul>
+                    <a href="#" class="price-btn">このプランで相談</a>
+                </div>
+                <div class="price-card popular reveal">
+                    <div class="popular-tag">人気No.1</div>
+                    <div class="price-header">
+                        <i class="fa-solid fa-gem plan-icon"></i>
+                        <h3>スタンダード</h3>
+                        <div class="price">¥100,000<span>〜</span></div>
+                    </div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> LP制作（1ページ）</li>
+                        <li><i class="fa-solid fa-check"></i> レスポンシブ対応</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>Firebase連携フォーム</strong></li>
+                        <li><i class="fa-solid fa-check"></i> <strong>独自ドメイン・公開代行</strong></li>
+                    </ul>
+                    <a href="#" class="price-btn-main">このプランで相談</a>
+                </div>
+                <div class="price-card reveal">
+                    <div class="price-header">
+                        <i class="fa-solid fa-crown plan-icon"></i>
+                        <h3>プレミアム</h3>
+                        <div class="price">¥200,000<span>〜</span></div>
+                    </div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> LP制作（制限なし）</li>
+                        <li><i class="fa-solid fa-check"></i> <strong>フルカスタムシステム</strong></li>
+                        <li><i class="fa-solid fa-check"></i> <strong>独自ドメイン・公開代行</strong></li>
+                        <li><i class="fa-solid fa-check"></i> <strong>運用サポート（3ヶ月）</strong></li>
+                    </ul>
+                    <a href="#" class="price-btn">このプランで相談</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="contact-footer">
+        <div class="container">
+            <h2>さあ、次の一歩を踏み出そう。</h2>
+            <p>無料相談はいつでも受け付けています。</p>
+            <a href="#" class="cta-pulse"><i class="fa-regular fa-envelope"></i> 無料で相談を開始する</a>
+        </div>
+    </footer>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+
+        
+// メニューを開閉する関数
+function toggleMenu() {
+    trigger.classList.toggle('active');
+    modal.classList.toggle('active');
+    overlay.classList.toggle('active');
+}
+
+// ボタンをクリックした時
+trigger.addEventListener('click', toggleMenu);
+
+// 背景（暗幕）をクリックした時も閉じる
+overlay.addEventListener('click', toggleMenu);
+
+// メニュー内のリンクをクリックしたら自動で閉じる
+menuItems.forEach(item => {
+    item.addEventListener('click', toggleMenu);
+});
+
+const trigger = document.getElementById('menu-trigger');
+const modal = document.getElementById('half-modal');
+const overlay = document.getElementById('modal-overlay');
+const menuItems = document.querySelectorAll('.modal-item');
+
+function toggleMenu() {
+    trigger.classList.toggle('active');
+    modal.classList.toggle('active');
+    overlay.classList.toggle('active');
+    
+    // 【プロの技】メニューが開いている時は、後ろの画面をスクロールさせない
+    if (modal.classList.contains('active')) {
+        document.body.style.overflow = 'hidden';
+    } else {
+        document.body.style.overflow = 'auto';
+    }
+}
+
+trigger.addEventListener('click', toggleMenu);
+overlay.addEventListener('click', toggleMenu);
+
+menuItems.forEach(item => {
+    item.addEventListener('click', toggleMenu);
+});
+    </script>
+</body>
+</html>
